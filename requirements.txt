@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+google-genai
+pydantic-settings
+redis[asyncio]
+summa
+newspaper3k
+beautifulsoup4
+lxml
+python-dotenv
+apscheduler
